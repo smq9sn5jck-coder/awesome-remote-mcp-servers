@@ -367,3 +367,22 @@ Join the MCP community to stay updated and connect with other developers:
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+
+## Compliance & Governance
+
+| Server | URL | Description |
+|--------|-----|-------------|
+| [CausalLayer](https://github.com/smq9sn5jck-coder/causallayer-mcp) | `https://mcp.faultkey.com/mcp` | AI liability attribution. Generates cryptographic CausalCertificates. EU AI Act compliant. |
+
+## How to Connect
+
+```json
+{
+  "mcpServers": {
+    "causallayer": {
+      "url": "https://mcp.faultkey.com/mcp"
+    }
+  }
+}
+```
